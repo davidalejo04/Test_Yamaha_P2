@@ -1,0 +1,19 @@
+USUARIO DE CONSUMO (SOLO LECTURA) - MODELO DIMENSIONAL P2_DW
+============================================================
+PLANTILLA DE EJEMPLO. Copia este archivo como credenciales_consumo_P2.txt
+y reemplaza la contrasena por la real. El archivo real NO se versiona.
+
+Servidor / instancia : localhost  (instancia por defecto MONCHS)
+Base de datos        : P2_DW
+Autenticacion        : SQL Server (modo mixto habilitado)
+Login / usuario      : p2_consumo
+Contrasena           : CAMBIA_ESTA_CONTRASENA
+Permisos             : db_datareader (lectura) + DENY INSERT/UPDATE/DELETE en dbo
+Vistas de consumo    : dbo.vw_Evento_Detalle, dbo.vw_Resumen_Documento
+
+Cadena de conexion ejemplo (ODBC):
+  DRIVER={ODBC Driver 17 for SQL Server};SERVER=localhost;DATABASE=P2_DW;UID=p2_consumo;PWD=CAMBIA_ESTA_CONTRASENA;TrustServerCertificate=yes
+
+Nota: la app informe_streamlit_P2.py lee la linea que empieza por DRIVER=.
+      usuario de solo lectura. No puede insertar, actualizar, borrar ni alterar objetos.
+      P2 (fuente) no se modifica.

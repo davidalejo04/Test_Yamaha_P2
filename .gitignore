@@ -1,0 +1,18 @@
+# Credenciales (contienen contrasena) - NO versionar
+credenciales_consumo_P2.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema / editores
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
